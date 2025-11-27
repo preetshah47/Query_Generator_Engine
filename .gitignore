@@ -1,0 +1,6 @@
+# Ignore virtual environment directory
+query_gen/
+
+# Ignore Python bytecode directories
+__pycache__/
+*.pyc
